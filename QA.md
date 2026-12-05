@@ -38,4 +38,14 @@ Completed December 4, 2026 against the local website.
 
 ## Publication
 
-Not yet published. A new GitHub repository must be created and GitHub Pages enabled after the user signs in to GitHub in the browser. Public deployment verification remains outstanding.
+Published on December 4, 2026:
+
+- Repository: https://github.com/sophiadesantis/joe-joe-coffee-acai-a2
+- Public website: https://sophiadesantis.github.io/joe-joe-coffee-acai-a2/
+- GitHub Pages source: `main`, repository root.
+- Website implementation commit: `45624c2f38db3892e718120c659bdb58a485b34a`.
+- GitHub Pages deployment completed successfully.
+- All deployed HTML, JavaScript, CSS, images, fonts, and font-license files returned HTTP 200 and matched the tested files byte for byte.
+- Live browser checks passed for menu filtering, saving and removing favorites, and the coffee/different quiz path (Fitspresso).
+- Live phone layout at 390px has no horizontal overflow. Mobile navigation closes after choosing a section, and the disclaimer stays at the top.
+- No browser console errors were observed on the published website.

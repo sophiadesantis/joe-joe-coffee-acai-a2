@@ -46,8 +46,10 @@ Open `http://localhost:8766/`.
 
 In the new repository, set **Settings → Pages → Deploy from a branch → main → /(root)**. `.nojekyll` keeps this a plain static site. All local references are relative so the website works at a repository subpath.
 
-Expected public address after deployment: `https://sophiadesantis.github.io/joe-joe-coffee-acai-a2/`.
+Published website: [Joe Joe Coffee & Açaí — Student Café Concept](https://sophiadesantis.github.io/joe-joe-coffee-acai-a2/).
+
+Repository: [sophiadesantis/joe-joe-coffee-acai-a2](https://github.com/sophiadesantis/joe-joe-coffee-acai-a2).
 
 ## Validation
 
-Browser verification covers local images and fonts, filtering, saved favorites and persistence, all six quiz outcomes, keyboard navigation, required disclaimer visibility, section links, and responsive layouts. A completed QA record is added after the checks finish.
+Browser verification covers local images and fonts, filtering, saved favorites and persistence, all six quiz outcomes, keyboard navigation, required disclaimer visibility, section links, and responsive layouts. The public deployment was verified on December 4, 2026, including byte-for-byte checks of all deployed application files, images, and fonts. See [QA.md](QA.md) for the completed record.
