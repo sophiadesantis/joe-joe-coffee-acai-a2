@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7ce4c">
+  <meta name="description" content="An educational café concept for Joe Joe Coffee & Açaí in Fairfield. Explore café favorites and find your café mood match.">
+  <title>Joe Joe Coffee & Açaí | Student Café Concept</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/dm-sans-400.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/fraunces.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="styles.css?v=1">
+  <script src="app.js?v=1" defer></script>
+</head>
+<body>
+  <div class="site-top">
+    <p class="educational-disclaimer">This website was created for educational purposes only and does not represent or reflect the official website of the business.</p>
+    <header class="site-header">
+      <a class="wordmark" href="#home" aria-label="Joe Joe student concept home">JOE<span class="bean" aria-hidden="true"></span>JOE<small>COFFEE &amp; AÇAÍ</small></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="site-nav"><span></span><span></span></button>
+      <nav id="site-nav" aria-label="Main navigation">
+        <a href="#menu">The menu</a>
+        <a href="#match">Find your match</a>
+        <a href="#story">Our story</a>
+        <a href="#visit">Visit us</a>
+        <a class="button button-small" href="https://joe-joe-109663.square.site/" target="_blank" rel="noopener noreferrer">Official ordering site<span class="sr-only"> (opens in a new tab)</span></a>
+      </nav>
+    </header>
+  </div>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">A LITTLE TASTE OF FAIRFIELD, CT</p>
+        <h1 id="hero-title">A little joe.<br>A lot of <em>joy.</em></h1>
+        <p class="hero-description">Your next coffee break starts here.<br>Find a favorite. Make a moment.</p>
+        <div class="hero-actions"><a class="button button-dark" href="#menu">Explore the menu</a><a class="underlined-link" href="#match">Find my café match</a></div>
+        <p class="hero-note"><span aria-hidden="true">✦</span> Coffee dates. Bowl breaks. Your kind of day.</p>
+      </div>
+      <div class="hero-photo">
+        <img src="assets/hero.webp" alt="JoeJoe coffee, açaí with fresh berries, and a chocolate-filled pastry" width="1600" height="1067" fetchpriority="high">
+        <div class="hero-sticker">GOOD SIPS.<br><span>Great company.</span></div>
+        <span class="photo-credit">JOEJOE CAFÉ · FAIRFIELD</span>
+      </div>
+    </section>
+    <div class="ritual-strip" aria-label="Café specialties"><span>Italian coffee</span><span aria-hidden="true">✦</span><span>Organic açaí</span><span aria-hidden="true">✦</span><span>A little everyday happiness</span></div>
+
+    <section class="menu-section section-wrap" id="menu" aria-labelledby="menu-title">
+      <div class="section-intro"><div><p class="eyebrow">SIP. SPOON. REPEAT.</p><h2 id="menu-title">Meet your next favorite.</h2></div><p>A coffee mood? A bowl mood?<br>There’s a little something for both.</p></div>
+      <div class="menu-toolbar"><div class="filters" role="group" aria-label="Filter menu"><button class="filter active" data-filter="all" aria-pressed="true">All favorites</button><button class="filter" data-filter="coffee" aria-pressed="false">Coffee</button><button class="filter" data-filter="acai" aria-pressed="false">Açaí</button><button class="filter" data-filter="sweet" aria-pressed="false">Something sweet</button><button class="filter saved-filter" data-filter="saved" aria-pressed="false">Saved <span id="saved-count">0</span></button></div><p id="menu-count" class="menu-count" aria-live="polite">6 café favorites</p></div>
+      <div class="menu-grid" id="menu-grid">
+        <article class="menu-card" data-id="coffee" data-categories="coffee"><div class="card-image"><img src="assets/coffee.webp" alt="A cappuccino with latte art beside pastries" width="900" height="900" loading="lazy"><span class="category-label">THE DAILY RITUAL</span></div><div class="card-copy"><h3>Italian coffee</h3><p>Espresso and cappuccino, made with BonJo coffee.</p><button class="save-button" data-save="coffee" aria-pressed="false" aria-label="Save Italian coffee"><span aria-hidden="true">♡</span><span class="save-label">Save favorite</span></button></div></article>
+        <article class="menu-card" data-id="acai" data-categories="acai"><div class="card-image"><img src="assets/acai.webp" alt="An açaí bowl topped with strawberries, blueberries, and granola" width="900" height="900" loading="lazy"><span class="category-label">THE FRUITY ONE</span></div><div class="card-copy"><h3>Organic açaí bowls</h3><p>Organic açaí, with house-made granola on the menu.</p><button class="save-button" data-save="acai" aria-pressed="false" aria-label="Save Organic açaí bowls"><span aria-hidden="true">♡</span><span class="save-label">Save favorite</span></button></div></article>
+        <article class="menu-card" data-id="fitspresso" data-categories="coffee"><div class="card-image"><img src="assets/fitspresso.webp" alt="A cup of JoeJoe Fitspresso with cinnamon on top" width="900" height="900" loading="lazy"><span class="category-label">A JOEJOE SIGNATURE</span></div><div class="card-copy"><h3>Fitspresso</h3><p>Double espresso, vanilla protein, and cinnamon.</p><button class="save-button" data-save="fitspresso" aria-pressed="false" aria-label="Save Fitspresso"><span aria-hidden="true">♡</span><span class="save-label">Save favorite</span></button></div></article>
+        <article class="menu-card" data-id="pastries" data-categories="sweet"><div class="card-image"><img src="assets/pastries.webp" alt="Flaky croissants and cornettos dusted with powdered sugar" width="900" height="900" loading="lazy"><span class="category-label">A SWEET LITTLE PAUSE</span></div><div class="card-copy"><h3>Fresh pastries</h3><p>Croissants, cornettos, and muffins.</p><button class="save-button" data-save="pastries" aria-pressed="false" aria-label="Save Fresh pastries"><span aria-hidden="true">♡</span><span class="save-label">Save favorite</span></button></div></article>
+        <article class="menu-card" data-id="ice" data-categories="sweet"><div class="card-image"><img src="assets/ice.webp" alt="Colorful scoops of Italian ice in cups" width="900" height="900" loading="lazy"><span class="category-label">SCOOP UP SOME JOY</span></div><div class="card-copy"><h3>Italian ice</h3><p>A cool, fruit-flavored treat.</p><button class="save-button" data-save="ice" aria-pressed="false" aria-label="Save Italian ice"><span aria-hidden="true">♡</span><span class="save-label">Save favorite</span></button></div></article>
+        <article class="menu-card" data-id="affogato" data-categories="coffee sweet"><div class="card-image"><img src="assets/affogato.webp" alt="Gelato topped with espresso in a glass" width="900" height="900" loading="lazy"><span class="category-label">THE BEST OF BOTH</span></div><div class="card-copy"><h3>Affogato</h3><p>Gelato meets hot espresso.</p><button class="save-button" data-save="affogato" aria-pressed="false" aria-label="Save Affogato"><span aria-hidden="true">♡</span><span class="save-label">Save favorite</span></button></div></article>
+      </div>
+      <div class="empty-state" id="empty-state" hidden><h3>Your favorites start here.</h3><p>Tap “Save favorite” on anything that catches your eye.</p><button class="button button-dark" id="show-all">Explore all favorites</button></div>
+      <div class="menu-footer"><p>Favorites stay in this browser. For current selections and prices, use the official menu.</p><a class="underlined-link" href="https://joe-joe-109663.square.site/" target="_blank" rel="noopener noreferrer">View official menu &amp; pickup<span class="sr-only"> (opens in a new tab)</span></a></div>
+      <p class="sr-only" id="save-status" role="status"></p>
+      <noscript><p>Menu filtering, favorites, and the quiz require JavaScript. You can still browse all six items and use the official menu link.</p></noscript>
+    </section>
+
+    <section class="match-section" id="match" aria-labelledby="match-title">
+      <div class="match-copy"><p class="eyebrow">THE CAFÉ MOOD MATCH</p><h2 id="match-title">A little<br>indecisive?<br><em>We get it.</em></h2><p>Two quick questions.<br>One very good place to start.</p><span class="match-spark" aria-hidden="true">✦</span></div>
+      <div class="quiz" id="quiz"><p class="eyebrow quiz-step" id="quiz-progress">YOUR MATCH · QUESTION 1 OF 2</p>
+        <form id="match-form">
+          <fieldset id="question-one"><legend>What sounds good?</legend><label class="quiz-option"><input type="radio" name="craving" value="coffee" required><span>Coffee first</span><span class="option-hint">A sip and a reset</span></label><label class="quiz-option"><input type="radio" name="craving" value="fruit"><span>Something fruity</span><span class="option-hint">Brighten up my break</span></label><label class="quiz-option"><input type="radio" name="craving" value="sweet"><span>A sweet treat</span><span class="option-hint">A little just-because</span></label><button type="button" class="button button-dark" id="quiz-next" disabled>Next question</button></fieldset>
+          <fieldset id="question-two" hidden><legend>Pick your pace.</legend><label class="quiz-option"><input type="radio" name="mood" value="classic"><span>Keep it classic</span><span class="option-hint">Something familiar</span></label><label class="quiz-option"><input type="radio" name="mood" value="different"><span>Try something different</span><span class="option-hint">Mix up my usual</span></label><div class="quiz-actions"><button type="button" class="text-button" id="quiz-back">Back</button><button type="submit" class="button button-dark" id="quiz-submit" disabled>Find my match</button></div></fieldset>
+        </form>
+        <div class="quiz-result" id="quiz-result" hidden aria-live="polite"><p class="result-kicker">IT’S A MATCH</p><img id="result-image" src="assets/coffee.webp" alt="Italian coffee" width="600" height="400"><h3 id="result-name" tabindex="-1">Italian coffee</h3><p id="result-copy"></p><div class="result-actions"><a class="button button-dark" href="https://joe-joe-109663.square.site/" target="_blank" rel="noopener noreferrer">See official menu<span class="sr-only"> (opens in a new tab)</span></a><button class="text-button" id="quiz-restart">Try again</button></div><p class="quiz-note">A playful suggestion, not an order.</p></div>
+      </div>
+    </section>
+
+    <section class="story-section section-wrap" id="story" aria-labelledby="story-title"><div class="story-photo"><img src="assets/cafe.webp" alt="JoeJoe coffee and a selection of freshly baked pastries on a wooden table" width="900" height="900" loading="lazy"><span class="story-photo-label">A MOMENT WORTH MAKING TIME FOR</span></div><div class="story-copy"><p class="eyebrow">ITALIAN COFFEE. FAIRFIELD HEART.</p><h2 id="story-title">More than<br>a coffee stop.</h2><p>Joe and Sarah, the husband-and-wife team behind JoeJoe, put community at the center of their café. Their aim: a welcoming spot for everyday connection.</p><p class="story-invitation">Bring a friend.<br>Find your corner.<br>Make it your little ritual.</p><a class="underlined-link" href="https://www.joejoefairfield.com/our-story" target="_blank" rel="noopener noreferrer">Read their story<span class="sr-only"> (opens in a new tab)</span></a></div></section>
+
+    <section class="visit-section" id="visit" aria-labelledby="visit-title"><div><p class="eyebrow">MAKE A LITTLE TIME FOR JOEJOE</p><h2 id="visit-title">See you<br>on Post Road.</h2><p class="address">1492 Post Road<br>Fairfield, CT</p><div class="visit-actions"><a class="button button-dark" href="https://www.google.com/maps/search/?api=1&amp;query=1492+Post+Road+Fairfield+CT" target="_blank" rel="noopener noreferrer">Get directions<span class="sr-only"> (opens in a new tab)</span></a><a class="underlined-link" href="tel:+12032923179">203-292-3179</a></div></div><div class="hours-panel"><p class="eyebrow">A GOOD DAY STARTS HERE</p><h3>Come on over.</h3><dl class="hours"><div><dt>Monday–Thursday</dt><dd>8am–5:45pm</dd></div><div><dt>Friday–Sunday</dt><dd>8am–6pm</dd></div></dl><p>Hours can change. Check the <a href="https://www.joejoefairfield.com/" target="_blank" rel="noopener noreferrer">official website<span class="sr-only"> (opens in a new tab)</span></a> before your visit.</p><div class="social-links" aria-label="JoeJoe social profiles"><a href="https://www.instagram.com/joejoe_fairfield/" target="_blank" rel="noopener noreferrer">Instagram<span class="sr-only"> (opens in a new tab)</span></a><a href="https://www.facebook.com/profile.php?id=61574790067909" target="_blank" rel="noopener noreferrer">Facebook<span class="sr-only"> (opens in a new tab)</span></a><a href="https://www.tiktok.com/@joejoecoffee" target="_blank" rel="noopener noreferrer">TikTok<span class="sr-only"> (opens in a new tab)</span></a></div></div></section>
+  </main>
+  <footer class="site-footer"><a class="footer-wordmark" href="#home">JOE JOE<small>COFFEE &amp; AÇAÍ</small></a><div><p>Student concept by Sophia DeSantis · MKTG 2241</p><p>Photos and café details from <a href="https://www.joejoefairfield.com/" target="_blank" rel="noopener noreferrer">JoeJoe’s official website<span class="sr-only"> (opens in a new tab)</span></a>.</p></div><a class="underlined-link" href="#home">Back to top</a></footer>
+</body>
+</html>
